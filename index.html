@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Services — Star Celebration Banquet Hall, Patna</title>
+  <title>About — Star Celebration Banquet Hall, Patna</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -139,8 +139,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
           <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
-          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">About</a>
-          <a href="/services/" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">Services</a>
+          <a href="/about/" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">About</a>
+          <a href="/services/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Services</a>
           <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
         </nav>
 
@@ -161,8 +161,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md">
         <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile Navigation">
           <a href="/" class="px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest" data-design-text-token="label-lg">Home</a>
-          <a href="/about/" class="px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest" data-design-text-token="label-lg">About</a>
-          <a href="/services/" class="px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Services</a>
+          <a href="/about/" class="px-gutter-md py-2.5 rounded-sm bg-light-surface-container-lowest font-label text-label-lg text-light-primary" data-design-text-token="label-lg">About</a>
+          <a href="/services/" class="px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest" data-design-text-token="label-lg">Services</a>
           <a href="/contact/" class="px-gutter-md py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest" data-design-text-token="label-lg">Contact</a>
           <a href="/contact/#inquiry" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-lg py-3 bg-light-primary text-light-on-primary rounded-sm font-label text-label-lg" data-design-text-token="label-lg">Book a Venue Tour</a>
         </nav>
@@ -170,163 +170,129 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </header>
 
     <main class="flex-1">
-      <!-- Services Header -->
-      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-xl md:pt-section pb-gutter-xl">
-        <div class="max-w-3xl flex flex-col gap-gutter-md">
-          <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Banquet &amp; Event Services</span>
-          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
-            Complete Event Hosting Under One Roof
-          </h1>
-          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
-            Choose a full-service wedding package or customize hall rental, floral stage decor, catering, and DJ sound to fit your guest count and budget.
-          </p>
-        </div>
+      <!-- About Hero -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Our Story &amp; Venue</span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Hospitality Built Around Your Family
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Conveniently situated at Markanday Complex on Gayatri Mandir Road—right in front of Harilal in Kankarbagh—Star Celebration was created to give Patna families an effortless, dignified, and well-organized venue for life’s biggest moments.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              From crystal chandelier lighting and gold-framed floral seating to clean guest suites and transparent pricing, our on-site team coordinates every detail so hosts can welcome guests with peace of mind.
+            </p>
+          </div>
 
-        <!-- Interactive Category Filter -->
-        <div class="mt-gutter-xl flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filter event services">
-          <button type="button" data-filter="all" class="filter-btn px-gutter-lg py-2.5 rounded-sm font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">All Services</button>
-          <button type="button" data-filter="wedding" class="filter-btn px-gutter-lg py-2.5 rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">Weddings</button>
-          <button type="button" data-filter="social" class="filter-btn px-gutter-lg py-2.5 rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">Engagements &amp; Parties</button>
-          <button type="button" data-filter="corporate" class="filter-btn px-gutter-lg py-2.5 rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change">Corporate &amp; Catering</button>
+          <div class="lg:col-span-6">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-sm">
+              <div class="aspect-[4/3] w-full overflow-hidden rounded-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBM91pBdo8EEXKrKqH-1SWf5sW6yeuy_512ABxUbQvOokx3fk1WiS77vYyTD2NIc8Rx2fP9TCXBXnfhvzaTdpV4anS84cy3qG5Z6QP3ISAPZQR2_leY4QQveG5epBNVffaXhGHgVIU6Pm1TfuoSX5-DaZkDDb6DD89KRalz3yduAW6fSnUNxoAvhjaqUr4c92mFfE2RC-t_qk3uL3nXJPL5sm3igY0gKYM-IvaICSeobE1-uXTxMzORCI8" alt="Star Celebration Banquet Hall brand showcase" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- Services Grid -->
-      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-gutter-xl md:pb-section">
-        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+      <!-- Amenities & Standards Grid -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+          <div class="max-w-2xl mb-gutter-xl flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Venue Amenities</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Thoughtful Infrastructure for Smooth Events
+            </h2>
+          </div>
 
-          <!-- Card 1 -->
-          <article data-category="wedding" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card flex flex-col justify-between h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
-            <div>
-              <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDw3Psndgf2cQMVOh7m08vt_G_n9Ycfa6VCrY9SRQAlGHuVobKYjr-m20p9jI1cCiHQrGtLoJlZmY5enHeGpi-OHAB_CDQC4C6ZVJhPZrcOiXNR7XmiiEm7wvtgou5v0HkPr0JXxoP5G30JK_plh2-xa12YKj_oPAeH2n1GYK8oiVcmaAY7HnJq6_Mz7GI6nKBe_RMHe0a36tEj84BTS-fIdvEsyOGGOkqevUC9qCahOGO7xp94zJlQ8z0" alt="Grand wedding stage with royal sofa" class="w-full h-full object-cover">
-              </div>
-              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Up to 600 Guests</span>
-                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Royal Wedding &amp; Reception</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Full-day exclusive access to the air-conditioned hall, royal stage &amp; mandap decor, bridal changing suite, and DJ sound.
-                </p>
-              </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">ac_unit</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Central Air-Conditioning</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Full-hall climate control keeps summer weddings and packed receptions comfortable for elders and children alike.
+              </p>
             </div>
-            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant">
-              <a href="/contact/#inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
-                <span data-design-text-token="label-lg">Request Wedding Quote</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </footer>
-          </article>
 
-          <!-- Card 2 -->
-          <article data-category="social" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card flex flex-col justify-between h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
-            <div>
-              <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8ADOorNQM_9WWLqviYT8U2GLo1AHrGFUo-08Vasqo3zesY29Kmj34yIgEvtaVol3qiD2th3EPNtrhQiEAF3xXysQKTgcZ4PXTOfX_Fa3fTeahriKSFB3VG08me9b6IsbqLOLbNA3wuFSbVJb-R9fy4a6BtnXnDaTbkHjO1zN-7Dw2-P4YE6uB7GR6UWu7tTD4Meq5KophnN-fCCJB0vKKZEWs4I1FBwsPkedVm2ecx5d_Sa7UDMsQ0oo" alt="Engagement and anniversary stage setup" class="w-full h-full object-cover">
-              </div>
-              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">100–350 Guests</span>
-                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Engagement &amp; Ring Ceremony</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Curated floral arch backdrop, couple seating sofa, welcome drinks counter, and customizable stage lighting for photography.
-                </p>
-              </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">bed</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bridal &amp; Guest Suites</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Clean, private rooms on-site for the bride, groom, and close family members to rest, dress, and store valuables safely.
+              </p>
             </div>
-            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant">
-              <a href="/contact/#inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
-                <span data-design-text-token="label-lg">Inquire for Engagement</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </footer>
-          </article>
 
-          <!-- Card 3 -->
-          <article data-category="corporate" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card flex flex-col justify-between h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
-            <div>
-              <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfJyd5nKd1rp1Ue5KkfurcWBzwWyw1LigKVp-0494nPbYzfbj8xRzazxXJQ2EACEWkqHChCcP3u8XCRSXTHI-VNLKA-ZtKDpNPvO29o57Yuwj6wdYHCBxv1Qn8o8vTcNvAQoHv1Yx_oqJHpvbWEXfz3AQ-nhl5tgrxM3lGvLwFIuyrV-qANoFle-B4q3dIUZv6hMYTw_bvrypOnjMkrHTUa44k9RrjZA1z46NAPVzU7kY4veiNPfSLpeM" alt="Illuminated buffet dining wing" class="w-full h-full object-cover">
-              </div>
-              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Veg &amp; Multi-Cuisine</span>
-                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">In-House Catering &amp; Buffet</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Hygienic North Indian, Mughlai, Chinese, and live chaat counters served in our dedicated buffet wing with attentive staff.
-                </p>
-              </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">restaurant</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dedicated Buffet Wing</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Spacious, well-lit dining and chaffing-dish counters separated cleanly from the main stage seating area.
+              </p>
             </div>
-            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant">
-              <a href="/contact/#inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
-                <span data-design-text-token="label-lg">View Menu Options</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </footer>
-          </article>
 
-          <!-- Card 4 -->
-          <article data-category="social" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card flex flex-col justify-between h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
-            <div>
-              <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxybybsVSpFkq24cdGHmT-_dffx-1n_yi2khd-yHVXwcNt8SlM5W4PT7uNfu2SI4ThF3meyqCVaRlESPzm-V3EVzGWVLx-EfTQHCJoUH1j08s0Ceqh3BMbFLsE9nOD9eUutRb6llBIFiX4iP0vxgE61hRLjDkhHdQdRbCtKN9HzX2OP-QM_OerL3TPXNit7TsUIS2jv-m3crQwf25qU7UXD1ipkm469tFWh6IjEMQSF1qxy_7QZ6zVMXU" alt="Floral pillar decoration" class="w-full h-full object-cover">
-              </div>
-              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Birthdays · Anniversaries</span>
-                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Birthdays &amp; Family Galas</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Celebrate 25th anniversaries, milestone birthdays, or baby showers with themed balloon and floral decor plus high-tea menus.
-                </p>
-              </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">local_parking</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Convenient Kankarbagh Access</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Easy-to-find landmark location opposite Harilal in Housing Board Colony with organized parking support.
+              </p>
             </div>
-            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant">
-              <a href="/contact/#inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
-                <span data-design-text-token="label-lg">Plan a Party</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </footer>
-          </article>
 
-          <!-- Card 5 -->
-          <article data-category="corporate" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card flex flex-col justify-between h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
-            <div>
-              <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMrP8zl9xekVu3qaDZu0dP5pYY4bmTzob-rkqI4W2zyhu4c8aozuG_AU0kFhIpsHwR5WFRHz6Au-SANs9fLr5Xul5kKjNEr7H1rhaBSvn855zccraPItfvcM3-tIGPnZH3-b6IhiH6-00FBxznXHtREi1jOuCkDI7HCuRQobqtxbaP41GI4zWl5NU0Ny7hls-dodUKAcXwvpo4LkICy7DlXxvgmbyiF_88o2mSSyr6Wb0Fo9PSumrQnMU" alt="Theater style seating for corporate seminars" class="w-full h-full object-cover">
-              </div>
-              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Seminars · Dealer Meets</span>
-                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Corporate Events &amp; Seminars</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Theater-style seating, microphone and PA system, high-speed power backup, and executive lunch buffets in central Kankarbagh.
-                </p>
-              </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">music_note</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">DJ &amp; Sound Ready</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                In-house audio setup and power backup for sangeet nights, corporate speeches, and wedding processions.
+              </p>
             </div>
-            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant">
-              <a href="/contact/#inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
-                <span data-design-text-token="label-lg">Book Corporate Hall</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </footer>
-          </article>
 
-          <!-- Card 6 -->
-          <article data-category="wedding" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card flex flex-col justify-between h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
-            <div>
-              <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPEFxnAlUD2V_U_fVlxvIfZIkHfFMsjwzRvqFNa_oCGQf1pt6g7K21_cNMhn9wVX_QOhxuGO2jpmhE_-2SSo1IRTEXDoU1wTqYXusLsY_ufNZ892WBap0VnS3dF8rMwQkSXvJUSf3C9X_szsMR6Nnl40wINX4jRMp-Xc-W4tej9F_2nm_49KdEm-wvU4Sc_mmubikxpq0usa0KsW-clf_BSik34z1vKTvpRTBZ-v0ucQtSbSbz5UiTbA" alt="Guest and bridal suite room" class="w-full h-full object-cover">
-              </div>
-              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
-                <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">On-Site Comfort</span>
-                <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bridal &amp; Guest Suites</h2>
-                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
-                  Private air-conditioned rooms included with wedding bookings for makeup, wardrobe changes, and family rest between rituals.
-                </p>
-              </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">local_florist</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Custom Floral Decor</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Floral pillar wraps, arched mandap backdrops, and themed balloon or rose installations tailored to your event.
+              </p>
             </div>
-            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant">
-              <a href="/contact/#inquiry" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-primary-container">
-                <span data-design-text-token="label-lg">Check Room Availability</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
-              </a>
-            </footer>
-          </article>
+          </div>
+        </div>
+      </section>
 
+      <!-- Real Facility Photo Tour -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Inside the Hall</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Real Photos of Our Spaces
+            </h2>
+          </div>
+          <a href="/contact/#inquiry" class="inline-flex items-center justify-center px-gutter-lg py-3 bg-light-primary text-light-on-primary rounded-sm font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Schedule an In-Person Visit</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfJyd5nKd1rp1Ue5KkfurcWBzwWyw1LigKVp-0494nPbYzfbj8xRzazxXJQ2EACEWkqHChCcP3u8XCRSXTHI-VNLKA-ZtKDpNPvO29o57Yuwj6wdYHCBxv1Qn8o8vTcNvAQoHv1Yx_oqJHpvbWEXfz3AQ-nhl5tgrxM3lGvLwFIuyrV-qANoFle-B4q3dIUZv6hMYTw_bvrypOnjMkrHTUa44k9RrjZA1z46NAPVzU7kY4veiNPfSLpeM" alt="Crystal chandeliers and dining buffet area" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="p-gutter-md font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Main Hall Chandeliers &amp; Buffet Wing</figcaption>
+          </figure>
+
+          <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxybybsVSpFkq24cdGHmT-_dffx-1n_yi2khd-yHVXwcNt8SlM5W4PT7uNfu2SI4ThF3meyqCVaRlESPzm-V3EVzGWVLx-EfTQHCJoUH1j08s0Ceqh3BMbFLsE9nOD9eUutRb6llBIFiX4iP0vxgE61hRLjDkhHdQdRbCtKN9HzX2OP-QM_OerL3TPXNit7TsUIS2jv-m3crQwf25qU7UXD1ipkm469tFWh6IjEMQSF1qxy_7QZ6zVMXU" alt="Floral decorated hall pillar" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="p-gutter-md font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Floral Pillar &amp; Entrance Styling</figcaption>
+          </figure>
+
+          <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPEFxnAlUD2V_U_fVlxvIfZIkHfFMsjwzRvqFNa_oCGQf1pt6g7K21_cNMhn9wVX_QOhxuGO2jpmhE_-2SSo1IRTEXDoU1wTqYXusLsY_ufNZ892WBap0VnS3dF8rMwQkSXvJUSf3C9X_szsMR6Nnl40wINX4jRMp-Xc-W4tej9F_2nm_49KdEm-wvU4Sc_mmubikxpq0usa0KsW-clf_BSik34z1vKTvpRTBZ-v0ucQtSbSbz5UiTbA" alt="Private bridal and guest changing room" class="w-full h-full object-cover">
+            </div>
+            <figcaption class="p-gutter-md font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Private Bridal &amp; Family Rest Suite</figcaption>
+          </figure>
         </div>
       </section>
     </main>
@@ -376,29 +342,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         menuBtn.setAttribute('aria-expanded', String(!isHidden));
       });
     }
-
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.service-card');
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const target = btn.getAttribute('data-filter');
-        filterBtns.forEach(b => {
-          b.classList.remove('bg-light-primary', 'text-light-on-primary');
-          b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
-        });
-        btn.classList.add('bg-light-primary', 'text-light-on-primary');
-        btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant');
-
-        cards.forEach(card => {
-          const cat = card.getAttribute('data-category');
-          if (target === 'all' || cat === target) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      });
-    });
   </script>
 
 
